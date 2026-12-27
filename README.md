@@ -30,18 +30,18 @@
 
 <pre>
 ╔══════════════════════════════════════════════════════════════════════╗
-║  SYSTEM ONLINE                                                      ║
-║                                                                    ║
-║  user        :: aristoph-ubrain                                    ║
-║  role        :: software developer                                 ║
-║  focus       :: web + mobile                                       ║
-║  location    :: Fortaleza - CE, Brazil                            ║
-║  stack       :: React / React Native / TypeScript / Node.js        ║
-║  mindset     :: clean code / integration / performance             ║
-║  status      :: LEARNING • BUILDING • SHIPPING                     ║
-║                                                                    ║
-║  > run(identity.scan)                                               ║
-║  > result: developer detected                                      ║
+║  SYSTEM ONLINE                                                       ║
+║                                                                      ║
+║  user        :: aristoph-ubrain                                      ║
+║  role        :: software developer                                   ║
+║  focus       :: web + mobile                                         ║
+║  location    :: Fortaleza - CE, Brazil                               ║
+║  stack       :: React / React Native / TypeScript / Node.js          ║
+║  mindset     :: clean code / integration / performance               ║
+║  status      :: LEARNING • BUILDING • SHIPPING                       ║
+║                                                                      ║
+║  > run(identity.scan)                                                ║
+║  > result: developer detected                                        ║
 ╚══════════════════════════════════════════════════════════════════════╝
 </pre>
 
@@ -49,7 +49,9 @@
 </tr>
 </table>
 
-## `> whoami `
+---
+
+## `> whoami()`
 
 Sou **José Ari**, desenvolvedor de software com experiência em aplicações **web e mobile**, integração de APIs, otimização de aplicações e boas práticas de código.
 
@@ -64,65 +66,22 @@ Minha trajetória combina **React, React Native, TypeScript, Node.js, bancos de 
 ```javascript
 const ari = {
   role: "Software Developer",
+  focus: ["Web", "Mobile", "REST APIs"],
 
-  frontend: [
-    "React",
-    "Next.js",
-    "React Native",
-    "Tailwind CSS"
-  ],
+  // além dos badges abaixo
+  languages: ["C/C++", "Java", "Python"],
+  data: ["SQLite"],
+  devops: ["CI/CD", "Oracle OCI"],
+  testing: ["React Testing Library", "Unit Testing"],
+  workflow: ["GitHub", "Figma", "Scrum"],
 
-  languages: [
-    "JavaScript",
-    "TypeScript",
-    "C/C++",
-    "Java",
-    "Python"
-  ],
-
-  backend: [
-    "Node.js",
-    "Express",
-    "Flask",
-    "REST APIs"
-  ],
-
-  databases: [
-    "MySQL",
-    "SQLite",
-    "MongoDB",
-    "Firebase"
-  ],
-
-  devops: [
-    "Docker",
-    "CI/CD",
-    "AWS",
-    "Oracle OCI"
-  ],
-
-  testing: [
-    "Jest",
-    "React Testing Library",
-    "Unit Testing"
-  ],
-
-  tools: [
-    "Git",
-    "GitHub",
-    "Linux",
-    "Figma",
-    "Scrum"
-  ],
-
-  mission:
-    "Build scalable software with clean and maintainable code"
+  mission: "Build scalable software with clean and maintainable code"
 };
 ```
 
 ---
 
-## `> skill.matrix`
+## `> skill.matrix()`
 
 <table width="100%">
 <tr>
@@ -170,29 +129,29 @@ const ari = {
 
 ---
 
-## `> github.matrix`
+## `> language.matrix()`
 
 <p align="center">
   <img
     src="./metrics.languages.svg"
-    alt="Languages"
+    alt="Linguagens mais usadas"
     width="600"
   />
 </p>
 
 ---
 
-## `> contribution.matrix`
+## `> contribution.matrix()`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
+<img src="https://raw.githubusercontent.com/aristoph-ubrain/aristoph-ubrain/output/snake.svg" alt="Cobrinha percorrendo as minhas contribuições no GitHub" width="100%" />
 
 </div>
 
 ---
 
-## `> education`
+## `> education.log()`
 
 **Centro Universitário Maurício de Nassau**
 
